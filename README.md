@@ -39,7 +39,9 @@ Licensed under the [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`).
 
 ## Status
 
-Version `0.2.0` – Published
+Version: `0.2.0` – Published  
+
+Release Date: 10<sup>th</sup> June 2026
 
 ---
 
